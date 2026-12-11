@@ -1,0 +1,23 @@
+name: freshy
+description: "FRESHY - Juice Bar mobile app (CI6330 Coursework 2) by Aslam."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ">=1.0.6 <3.0.0"
+  http: ">=1.1.0 <2.0.0"                 # talk to Firebase REST API
+  shared_preferences: ">=2.2.0 <3.0.0"   # offline storage on the phone
+  flutter_riverpod: ">=2.5.0 <4.0.0"     # state management
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ">=3.0.0 <7.0.0"
+
+flutter:
+  uses-material-design: true
