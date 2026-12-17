@@ -1,0 +1,85 @@
+{
+  "menu": {
+    "j1": {
+      "name": "Orange Sunrise",
+      "emoji": "🍊",
+      "category": "Fruit",
+      "price": 450,
+      "description": "Fresh oranges squeezed to order. Full of vitamin C.",
+      "available": true
+    },
+    "j2": {
+      "name": "Mango Magic",
+      "emoji": "🥭",
+      "category": "Fruit",
+      "price": 550,
+      "description": "Thick, sweet mango juice made with ripe local mangoes.",
+      "available": true
+    },
+    "j3": {
+      "name": "Watermelon Cooler",
+      "emoji": "🍉",
+      "category": "Fruit",
+      "price": 400,
+      "description": "Light and cooling watermelon juice for hot days.",
+      "available": true
+    },
+    "j4": {
+      "name": "Pineapple Punch",
+      "emoji": "🍍",
+      "category": "Fruit",
+      "price": 450,
+      "description": "Sweet and tangy pineapple with a hint of mint.",
+      "available": true
+    },
+    "j5": {
+      "name": "Green Detox",
+      "emoji": "🥒",
+      "category": "Detox",
+      "price": 600,
+      "description": "Cucumber, spinach, apple and lime. Clean and fresh.",
+      "available": true
+    },
+    "j6": {
+      "name": "Beetroot Boost",
+      "emoji": "🍠",
+      "category": "Detox",
+      "price": 600,
+      "description": "Beetroot, carrot and ginger for an energy kick.",
+      "available": true
+    },
+    "j7": {
+      "name": "Lime Mint Fresh",
+      "emoji": "🍋",
+      "category": "Detox",
+      "price": 350,
+      "description": "Lime juice with fresh mint leaves and a little honey.",
+      "available": true
+    },
+    "j8": {
+      "name": "Strawberry Smoothie",
+      "emoji": "🍓",
+      "category": "Smoothie",
+      "price": 700,
+      "description": "Strawberries blended with yoghurt and milk.",
+      "available": true
+    },
+    "j9": {
+      "name": "Banana Shake",
+      "emoji": "🍌",
+      "category": "Smoothie",
+      "price": 500,
+      "description": "Creamy banana blended with milk and a touch of cinnamon.",
+      "available": true
+    },
+    "j10": {
+      "name": "Avocado Smoothie",
+      "emoji": "🥑",
+      "category": "Smoothie",
+      "price": 750,
+      "description": "Rich avocado blended with milk and honey.",
+      "available": true
+    }
+  },
+  "orders": {}
+}
